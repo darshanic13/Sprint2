@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Failed suite [Suite]" guice-stage="DEVELOPMENT">
+  <test thread-count="5" name="Test(failed)">
+    <classes>
+      <class name="srcipts.CountryPassTests">
+        <methods>
+          <include name="testInvalidEmailCountryPass"/>
+          <include name="openApp"/>
+          <include name="closeApp"/>
+          <include name="testInvalidDateCountryPass"/>
+        </methods>
+      </class> <!-- srcipts.CountryPassTests -->
+      <class name="srcipts.VaccinationPageTests">
+        <methods>
+          <include name="testBlankMandatoryFieldsVaccination"/>
+          <include name="openApp"/>
+          <include name="testInvalidAgeVaccination"/>
+          <include name="closeApp"/>
+          <include name="testInvalidAadhaarVaccination"/>
+        </methods>
+      </class> <!-- srcipts.VaccinationPageTests -->
+    </classes>
+  </test> <!-- Test(failed) -->
+</suite> <!-- Failed suite [Suite] -->
